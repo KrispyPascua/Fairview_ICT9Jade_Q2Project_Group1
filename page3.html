@@ -6,8 +6,15 @@
     <title>Q2 Project</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
+        body{
+            background-image: url(https://images.playgroundai.com/0fd28a0c-d812-475a-9464-14ee8d412fb8.jpeg?c=1); 
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+        }
         .custom-navbar{
-            background-color: #9DDAC6;
+            background-color: #359FA0;
         }
         .navbar-nav{
             gap: 50px;
@@ -18,12 +25,26 @@
             min-width: 110px;
             flex-shrink: 0;
             white-space: nowrap;
-            background-color: #FF4848;
+            background-color:  #FF8C52;;
         }
         #logo{
             display: block;
             margin-left: auto;
             margin-right: auto;
+        }
+        .container1{
+            width: 1000px;
+            height: 475px;
+            border-radius: 10px;
+            background-color: rgba(28, 3, 56, 0.625);
+            color: white;
+            text-align: center;     
+            margin-left: 250px;
+            position: absolute;
+            bottom: 300px;
+            left: 16px;
+            padding: 20px;
+            
         }
         h1{
             text-align: center;
@@ -31,9 +52,9 @@
             color: white;
         }
         h3{
-            font-weight: bold;
+            font-weight: lighter;
             color: white;
-            background-color: #359FA0;
+            background-color: #0c4397;
             padding: 5px;
         }
         #container{
@@ -47,7 +68,7 @@
             box-shadow: white;
         }
         header{
-            background-color: #359FA0;
+            background-color: #0c4397;
             padding: 10px;
             border-radius: 10px;
         }
@@ -58,15 +79,9 @@
         span{
             font-weight: bold;
         }
-        #submit {
-            padding: 10px 100px;
-            text-align: center;
-            display: block;
-            margin: 0 auto;
-            background-color: rgb(209, 126, 47);
-            color: white;
-            font-family: Montserrat;
-            font-weight: bold;
+        ol{
+            list-style-type: decimal;
+            text-align: justify;
         }
     </style>
 
@@ -79,13 +94,13 @@
     <div class="collapse navbar-collapse" id="mynavbar">
       <ul class="navbar-nav mx-auto">
         <li class="nav-item">
-          <a class="nav-link" href="#Home">Home Page</a>
+          <a class="nav-link" href="file:///C:/Users/Krishna/Documents/ICT%20notes/2nd%20Quarter/Assessments/Q2%20Project/index.html">Home Page</a>
         </li>
          <li class="nav-item">
-          <a class="nav-link" href="#Courses">Courses Offer</a>
+          <a class="nav-link" href="file:///C:/Users/Krishna/Documents/ICT%20notes/2nd%20Quarter/Assessments/Q2%20Project/page2.html">Courses Offer</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#Enroll">Enroll Now</a>
+          <a class="nav-link" href="file:///C:/Users/Krishna/Documents/ICT%20notes/2nd%20Quarter/Assessments/Q2%20Project/page3.html">Enroll Now</a>
         </li>
         <li class="nav-item">
           <a class="nav-link" href="#Contact">Contact Us</a>
@@ -102,10 +117,34 @@
   </div>
 </nav>
 </head>
-<br>
-<br>
 
 <body>
+    <div class="container-fluid m-0 p-0" id="hero">
+        <div class="row">
+            <div class="col" style="display: inline-block; position: relative;">
+                <img src="https://cdn.tatlerasia.com/tatlerasia/i/2023/01/26142736-14_cover_1067x707.jpg" id="image1" class="img-fluid w-100 d-block" alt="image1" style="display: block; width: 100%; height: auto;">
+                <div class="container1">
+                    <h2 style="font-size: 40px; font-weight: lighter;">Welcome to O.B. Montessori Center!</h2>
+                    <br>
+                    <h4 style="font-size: 18px; font-weight: lighter;">Thank you for considering our school for your child's education. Our application process is now online for your convenience. Please follow these steps to complete your application:</h4>
+                    <br>
+                    <ol>
+                        <li><b>Fill out the online Application Form:</b> Complete all sections of the form accurately.</li>
+                        <br>
+                        <li><b>Review the list of requirements:</b> Click the link provided to view the list of documents needed for submission.</li>
+                        <br>
+                        <li><b>Upload required documents:</b> Scan and upload the necessary documents. Once uploaded, click the SUBMIT button.</li>
+                        <br>
+                        <li><b>Confirmation receipt:</b> You will receive an SMS confirmation with your application ID and password for tracking purposes.</li>
+                        <br>
+                        <li><b>Await evaluation:</b> The Admissions Office will review your application and inform you of the evaluation outcome.</li>
+                        <br>
+                    </ol>
+                    <h4 style="font-size: 18px; font-weight: lighter;">We look forward to receiving your application and welcoming you to the O.B. Montessori Center community!</h4>
+                </div>
+            </div>
+        </div>
+    </div>
     <div class="container-fluid" id="container">
         <div class="row">
             <div class="col">
@@ -120,6 +159,49 @@
                 <br>
                 <div class="container-fluid" id="fillup">
                     <form action="">
+                        <h3>Application for Admission</h3>
+                        <div class="row">
+                            <div class="col-6">
+                                <span><label for="grade">Incoming Grade Level:</label></span>
+                                <br>
+                                <select class="form-select"name="grades" id="grade">
+                                    <option value="select"> Select Grade Level</option>
+                                    <option value="1">CASA (FREE TRIAL)</option>
+                                    <option value="2">Junior Casa</option>
+                                    <option value="3">Junior Advanced Casa</option>
+                                    <option value="4">Advanced Casa</option>
+                                    <option value="5">GRADE 1</option>
+                                    <option value="6">GRADE 2</option>
+                                    <option value="7">GRADE 3</option>
+                                    <option value="8">GRADE 4</option>
+                                    <option value="9">GRADE 5</option>
+                                    <option value="10">GRADE 5</option>
+                                    <option value="11">GRADE 6</option>
+                                    <option value="12">GRADE 7</option>
+                                    <option value="13">GRADE 8</option>
+                                    <option value="14">GRADE 9</option>
+                                    <option value="15">GRADE 10</option>
+                                    <option value="16">GRADE 11</option>
+                                    <option value="17">GRADE 12</option>
+                                </select>
+                            </div>
+
+                            <div class="col-6">
+                                <span><label for="branch">Branch for Admission:</label></span>
+                                <br>
+                                <select class="form-select"name="branches" id="branch">
+                                    <option value="select"> Select Branch</option>
+                                    <option value="1">Greenhills Campus</option>
+                                    <option value="2">Sta. Ana Campus</option>
+                                    <option value="3">Las Piñas Campus</option>
+                                    <option value="4">Angeles Campus</option>
+                                    <option value="5">Fairview Campus</option>
+                                </select>
+                            </div>
+                        </div>
+                        <br>
+                        <br>
+
                         <h3>Student Information</h3>
                         <br>
                         
@@ -177,8 +259,8 @@
                             <div class="col-4">
                                 <span><label for="religion">Religious Affiliation</label></span>
                                 <br>
-                                <select class="form-select"name="religions" id="religion" class="form-control">
-                                    <option value="select" disabled> Select Religious Affiliation</option>
+                                <select class="form-select"name="religions" id="religion">
+                                    <option value="select"> Select Religious Affiliation</option>
                                     <option value="1">Roman Catholic</option>
                                     <option value="2">Iglesia ni Christo</option>
                                     <option value="3">Born Again Christian</option>
@@ -320,9 +402,7 @@
                         <br>
                         <br>
 
-                        <div class="d-grid gap-3">
-                            <button type="button" class="btn btn-block" id="submit">Submit</button>
-                        </div>
+                        <a href="file:///C:/Users/Krishna/Documents/ICT%20notes/2nd%20Quarter/Assessments/Q2%20Project/index.html" class="btn btn-warning" style=" display: block; margin: 0 auto; width: 200px; height: 40px; font-weight: lighter;">Apply Now!</a>
                         <br>
                         <br>
                     </form>
