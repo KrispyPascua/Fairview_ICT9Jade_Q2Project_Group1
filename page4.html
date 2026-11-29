@@ -25,78 +25,26 @@
             justify-content: center;
             align-items: center;
         }
-        .campus{
-            display: flex;
-            justify-content: center;
-            gap: 50px;
-            padding: 48px;
-            margin: 0;
-            margin-right: 0px;
-        }
-
-        .campus li {
-            width: 300px;
-            flex-shrink: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-        }
-        .campus li span {
-            white-space: nowrap;
-            font-size: 20px;
-            text-align: center;
-            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-            font-weight: bold;
-            color:  #23415C;;
-        }
-
-        .campus li span::before {
-            content: none;
-        }
-        #photo1{
-            width: 300px;
-            height: 200px;
-            object-fit: cover;
-            margin-bottom: 5px;
-        }
-        #photo2{
-             width: 300px;
-            height: 200px;
-            object-fit: cover;
-            margin-bottom: 5px;
-        }
-        #photo3{
-             width: 300px;
-            height: 200px;
-            object-fit: cover;
-            margin-bottom: 5px;
-        }
-        #photo4{
-             width: 300px;
-            height: 200px;
-            object-fit: cover;
-            margin-bottom: 5px;
-        }
-        #photo5{
-             width: 300px;
-            height: 200px;
-            object-fit: cover;
-            margin-bottom: 5px;
-        }
+        
         h1{
             text-align: center;
             font-weight: bolder;
             font-family: Montserrat;
+            color: #359FA0;
         }
         h2{
             text-align: center;
             font-weight: bold;
             font-family: Poppins;
         }
+    
         p{
             text-align: center;
             font-size: 18px;
+        }
+        span{
+            font-weight: bold;
+            font-size: 20px;
         }
     </style>
 </head>
@@ -110,24 +58,23 @@
     <div class="collapse navbar-collapse" id="mynavbar">
       <ul class="navbar-nav mx-auto">
         <li class="nav-item">
-          <a class="nav-link" href="#Home">Home Page</a>
+          <a class="nav-link" href="index.html">Home Page</a>
         </li>
          <li class="nav-item">
-          <a class="nav-link" href="#Courses">Courses Offer</a>
+          <a class="nav-link" href="page2.html">Courses Offer</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#Enroll">Enroll Now</a>
+          <a class="nav-link" href="page3.html">Enroll Now</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#Contact">Contact Us</a>
+          <a class="nav-link" href="page4.html">Contact Us</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#About">About the Students</a>
+          <a class="nav-link" href="page5.html">About the Students</a>
         </li>
       </ul>
       <form class="d-flex align-items-center gap-2 navbar-form">
         <input class="form-control search-input" type="search" placeholder="Search">
-        <button class="btn portal-btn" type="button">My Portal</button>
         <button class="btn portal-btn" type="button">Search</button>
       </form>
     </div>
@@ -135,59 +82,135 @@
 </nav>
 
 <br>
-<section id="Contact" style="padding: 50px 0;">
+<section id="Contact" style="padding: 50px 0; background-image: url(https://img.magnific.com/premium-photo/soft-pastel-wavy-lines-white-background-perfect-modern-design-abstract-art_1029370-12181.jpg?semt=ais_hybrid&w=740&q=80); background-position: center; background-repeat: no-repeat;background-attachment: fixed; background-size: cover;">
+    <div class="container">
+        <div class="row">
+            <h1>Talk to us!</h1>
+            <br>
+            <br>
+            <br>
+            <h5 style="text-align: center; font-weight: lighter; font-family: Poppins; color: #145b79;">If you have questions, need more information, or want to schedule a visit, we are here to help.</h5>
+            <br>
+            <br>
+            <br>
+            <div class="col-6">
+                <span><label for="name">What's your name?</label></span>
+                <br>
+                <input type="name" id="name" name="name" class="form-control" placeholder="Name" required>
+                <br>
+                <br>
+                <br>
 
-<h2>Our Office Hours</h2>
-            <table class="table-bordered align-middle p-3 text-center mx-auto" style="width: 80%">
+                <span><label for="email">What's your email address?</label></span>
+                <br>
+                <input type="name" id="email" name="email" class="form-control" placeholder="Email address" required>
+                <br>
+                <br>
+                <br>
+                 
+                <span><label for="message">What's your question?</label></span>
+                <br>
+                <textarea id="message" name="message" class="form-control" rows="6" required></textarea>
+            </div>
+
+            <div class="col-4">
+                <div class="container1" style="margin-top: 30px;">
+                    <img src="https://cloud.gmelius.com/public/logos/google/Gmail_Logo_512px.png" alt="mail" id="mail" style="width: 70px; height: 50px; margin-left: 100px;">
+                    <br>
+                    <br>
+                    <h6 style="font-size: 20px; font-weight: bold; margin-left: 75px;">Prefer Email?</h6>
+                    <p style="margin-right: 150px; margin-bottom: 0px; margin-left: 5px;">You can also reach us at:</p>
+                    <p style="margin-right: 150px; color: #3a9ec2; margin-left: 5px;">info@obmontessori.edu.ph</p>
+                    <br>
+                    <br>
+
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/072/951/200/small/3d-phone-icon-blue-chat-bubble-with-handset-symbol-isolated-on-transparent-background-free-png.png" alt="call" id="call" style="width: 90px; height: 90px; margin-left: 100px;">
+                    <br>
+                    <br>
+                    <h6 style="font-size: 20px; font-weight: bold; margin-left: 75px;">Prefer a call?</h6>
+                    <p style="margin-right: 150px; margin-bottom: 0px; margin-left: 5px;">You can also call us at:</p>
+                    <p style="margin-right: 150px; color: #3a9ec2; margin-left: 5px;">+63 2 8722 9720 to 26</p>
+                </div>
+            </div>
+
+            <div class="col-2">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp69CsA2gHGpmwf8DsQS2ezhoF7eIZndmDjmx0hTwJdHXHrZeoJD2INJLg&s=10" alt="image" id="image" style="height: 470px; width: 300px; transform: translateX(-100px); border-radius: 10px;">
+            </div>
+        </div>
+    </div>
+    <br>
+    <br>
+
+<h2 style="color:#359FA0;">Our Office Hours</h2>
+<br>
+<table class="table-bordered align-middle p-3 text-center mx-auto" style="width: 80%">
                 <thead>
                     <tr style="background-color: lch(99.14% 12.66 107.58)">
                         <th>DAY</th>
-                        <th>OFFICE HOURS</th>
-                        <th>DEPARTMENT</th>
+                        <th>MORNING</th>
+                        <th>AFTERNOON</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
                         <td>Monday</td>
-                        <td>8:00 AM - 4:00 PM</td>
-                        <td>REGISTRAR'S OFFICE</td>
+                        <td>8:00 a.m. - 11:00 a.m. </td>
+                        <td>1:00 p.m. - 3:00 p.m.</td>
                     </tr>
                     <tr>
                         <td>Tuesday</td>
-                        <td>8:00 AM - 4:00 PM</td>
-                        <td>ACCOUNTING OFFICE</td>
+                        <td>8:00 a.m. - 11:00 a.m. </td>
+                        <td>1:00 p.m. - 3:00 p.m.</td>
                     </tr>
                     <tr>
                         <td>Wednesday</td>
-                        <td>8:00 AM - 4:00 PM</td>
-                        <td>GUIDANCE OFFICE</td>
+                        <td>8:00 a.m. - 11:00 a.m. </td>
+                        <td>1:00 p.m. - 3:00 p.m.</td>
                     </tr>
                     <tr>
                         <td>Thursday</td>
-                        <td>8:00 AM - 4:00 PM</td>
-                        <td>FACULTY OFFICE</td>
+                        <td>8:00 a.m. - 11:00 a.m. </td>
+                        <td>1:00 p.m. - 3:00 p.m.</td>
                     </tr>
                     <tr>
                         <td>Friday</td>
-                        <td>8:00 AM - 3:00 PM</td>
-                        <td>ADMIN OFFICE</td>
+                        <td>8:00 a.m. - 11:00 a.m. </td>
+                        <td>1:00 p.m. - 3:00 p.m.</td>
                     </tr>
                 </tbody>
-            </table>
-<br>
-            <h2 style="font-size: 24px;">Contact Us</h2>
-            <p>For inquiries, please reach out to us by answering the form below:</p>
-        <form>
-            <label for="Name" class="form-label">Full Name</label>
-            <input type="text" class="form-control" id="name" placeholder="Enter your full name">
-            <label for="email" class="form-label">Email</label>
-            <input type="email" class="form-control" id="email" placeholder="Enter your email">
-            <label for="message" class="form-label">Send us a Message</label>
-            <textarea class="form-control" id="message" rows="3" placeholder="Enter your message"></textarea>
-            <button type="submit" class="btn" style="background-color: hsl(0, 0%, 100%); border-color: #FFD371; color: #FFD371;">Submit</button>
-        </form>
-<br>
+</table>
 </section>
+<hr>
+<br>
+<div class="container3">
+    <div class="row">
+        <div class="col-6">
+            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/a23158c8-e745-46c5-9df6-a590c69c9c58/OBMC+-+60TH+LOGO+-+DIAMOND+SLOGAN+-+APPROVED+-+2026+FA_OBMC+-+COLOR+VERTICAL.png" alt="" style="width: 200px; height: 250px; margin-left: 150px;">
+        </div>
+        <div class="col-3">
+            <ul style="list-style-type: none;">
+                <h5 style="font-weight: bold;">Location</h5>
+               <li>Angeles City, Pampanga</li>
+               <li>Fairview, Quezon City</li>
+               <li>Greenhills, San Juan City</li>
+               <li>B.F. Homes, Las Piñas City</li>
+               <li>Sta. Ana, Manila City</li>
+            </ul>
+        </div>
+        <div class="col-3">
+            <ul style="list-style-type: none;">
+                <h5 style="font-weight: bold;">Contact</h5>
+                <li>+63 2 8722 9720 to 26</li>
+                <li>info@obmontessori.edu.ph</li>
+                <a href="https://www.facebook.com/" target="_blank" style="color: purple;">Facebook</a>
+                <br>
+                <a href="https://www.youtube.com/" target="_blank" style="color: purple;">YouTube</a>
+                <br>
+                <a href="https://www.instagram.com/?hl=en" target="_blank" style="color: purple;">Instagram</a>
+            </ul>
+        </div>
+    </div>
+</div>
 
 <footer>
     <p style="color: white; background-color: #359FA0; padding: 10px; text-align: center;">@2026 O.B. Montessori Center. All Rights Reserved.</p>
